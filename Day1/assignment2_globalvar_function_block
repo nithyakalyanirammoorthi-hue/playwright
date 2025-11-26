@@ -1,0 +1,17 @@
+var genderType = "female";
+function printGender()
+{
+    let colour = "brown"
+    if(genderType=="female")
+    {
+        var age = 30
+        let colour = "pink"
+        console.log("The value of colour inside the if block : " +colour)
+    }
+        console.log("The value of colour outside if block is: " +colour)
+
+    console.log("The value of age outside if block is: " +age)
+
+} 
+printGender()
+console.log("The value of gender outside the function is: " +genderType)
